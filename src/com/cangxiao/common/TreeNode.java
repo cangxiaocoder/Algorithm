@@ -8,6 +8,7 @@ package com.cangxiao.common;
 public class TreeNode {
 
     public int val;
+    public TreeNode parent;
     public TreeNode left;
     public TreeNode right;
 
@@ -19,5 +20,10 @@ public class TreeNode {
         this.val = val;
         this.left = left;
         this.right = right;
+    }
+
+    public TreeNode(int val, TreeNode parent) {
+        this.val = val;
+        this.parent = parent;
     }
 }
