@@ -14,10 +14,10 @@ public class MaxSunString {
 
     public static void main(String[] args) {
 //        String str = "abcabcbb";
-//        String str = "pwwkew";
+        String str = "pwwkew";
 //        String str = "s";
 //        String str = "mq";
-        String str = "eea";
+//        String str = "eea";
         int length = new MaxSunString().lengthOfLongestSubstring(str);
         System.out.println(length);
     }
