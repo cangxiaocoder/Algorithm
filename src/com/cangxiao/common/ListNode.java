@@ -45,4 +45,17 @@ public class ListNode {
         System.out.println(sb);
 
     }
+
+    @Override
+    public String toString() {
+        ListNode p = this;
+        StringBuilder sb = new StringBuilder();
+        sb.append("{");
+        while (p != null) {
+            sb.append(p.val).append(", ");
+            p = p.next;
+        }
+        sb.append("null}");
+        return sb.toString();
+    }
 }

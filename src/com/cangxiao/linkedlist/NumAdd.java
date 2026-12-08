@@ -1,5 +1,7 @@
 package com.cangxiao.linkedlist;
 
+import com.cangxiao.common.ListNode;
+
 /**
  * @Author: cangxiao
  * @Since: 11/11/2026

@@ -1,7 +1,7 @@
 package com.cangxiao.leetCode.linkedList;
 
 
-import com.cangxiao.linkedlist.ListNode;
+import com.cangxiao.common.ListNode;
 
 /**
  * @Author cangxiao

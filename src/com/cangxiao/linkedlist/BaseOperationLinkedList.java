@@ -1,5 +1,7 @@
 package com.cangxiao.linkedlist;
 
+import com.cangxiao.common.ListNode;
+
 import java.lang.reflect.Modifier;
 
 /**

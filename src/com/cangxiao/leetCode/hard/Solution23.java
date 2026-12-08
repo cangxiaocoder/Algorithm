@@ -1,6 +1,6 @@
 package com.cangxiao.leetCode.hard;
 
-import com.cangxiao.linkedlist.ListNode;
+import com.cangxiao.common.ListNode;
 
 import java.util.Comparator;
 import java.util.PriorityQueue;

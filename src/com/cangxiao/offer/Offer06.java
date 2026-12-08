@@ -1,6 +1,6 @@
 package com.cangxiao.offer;
 
-import com.cangxiao.linkedlist.ListNode;
+import com.cangxiao.common.ListNode;
 
 import java.util.ArrayList;
 import java.util.List;

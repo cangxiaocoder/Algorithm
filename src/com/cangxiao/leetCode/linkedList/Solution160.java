@@ -1,6 +1,6 @@
 package com.cangxiao.leetCode.linkedList;
 
-import com.cangxiao.linkedlist.ListNode;
+import com.cangxiao.common.ListNode;
 
 /**
  * 给你两个单链表的头节点headA 和 headB ，请你找出并返回两个单链表相交的起始节点。如果两个链表没有交点，返回 null 。
